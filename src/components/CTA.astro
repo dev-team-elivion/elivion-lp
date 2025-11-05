@@ -35,7 +35,8 @@
       <!-- RIGHT COLUMN: -->
       <div class="relative">
         <div class="relative p-6 sm:p-8 bg-gradient-to-br from-white/5 to-white/[0.02] border border-white/10 rounded-3xl backdrop-blur-xl shadow-2xl">
-          <form class="space-y-4 sm:space-y-6" action="https://formspree.io/f/xovpgqnl" method="POST">
+          <form class="space-y-4 sm:space-y-6" action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="635f8c7b-524a-4cae-bc03-2578ccbade24" />
             <div class="space-y-2">
               <label for="name" class="block text-sm font-medium text-slate-300">Full Name</label>
               <div class="relative">
@@ -79,6 +80,9 @@
                 <div class="absolute inset-0 border border-elivion-green rounded-xl opacity-0 focus-within:opacity-100 transition-opacity duration-300 pointer-events-none"></div>
               </div>
             </div>
+
+            <!-- hCaptcha -->
+            <div class="h-captcha" data-captcha="true"></div>
 
             <button
               type="submit"
